@@ -1,0 +1,15 @@
+{
+  "name": "DHT11 Monitor",
+  "short_name": "DHT11",
+  "description": "Giám sát nhiệt độ, độ ẩm từ ESP32 + DHT11 qua GitHub",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1720",
+  "theme_color": "#0f1720",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
